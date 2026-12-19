@@ -1,0 +1,84 @@
+{
+  "title": "Abadi Nan Jaya",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Abadi Nan Jaya.mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:4 (mov_text)",
+      "cues": 1347,
+      "default": true
+    },
+    {
+      "id": "indonesia_cc",
+      "lang": "id",
+      "label": "Indonesia (CC)",
+      "file": "subs/indonesia_cc.vtt",
+      "sourceFile": "internal#s:5 (mov_text)",
+      "cues": 1947,
+      "default": false
+    },
+    {
+      "id": "indonesia_forced",
+      "lang": "id",
+      "label": "Indonesia (Forced)",
+      "file": "subs/indonesia_forced.vtt",
+      "sourceFile": "internal#s:7 (mov_text)",
+      "cues": 146,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 1383,
+      "default": false
+    },
+    {
+      "id": "english_2",
+      "lang": "en",
+      "label": "English #2",
+      "file": "subs/english_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 1408,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 1971,
+      "default": false
+    },
+    {
+      "id": "english_forced",
+      "lang": "en",
+      "label": "English (Forced)",
+      "file": "subs/english_forced.vtt",
+      "sourceFile": "internal#s:6 (mov_text)",
+      "cues": 8,
+      "default": false
+    },
+    {
+      "id": "chinese",
+      "lang": "zh",
+      "label": "Chinese",
+      "file": "subs/chinese.vtt",
+      "sourceFile": "internal#s:3 (mov_text)",
+      "cues": 1349,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt32643830",
+  "createdAt": "2026-12-19T00:59:47Z",
+  "imdbId": "tt32643830"
+}
